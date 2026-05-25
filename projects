@@ -1,0 +1,3 @@
+;;; -*- lisp-data -*-
+(("/home/nainteeth/.config/emacs/") ("/home/nainteeth/rustlings/")
+ ("/home/nainteeth/guessing_game/"))
