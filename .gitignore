@@ -1,6 +1,2 @@
-backups/
-eln-cache/
-auto-save-list/
-recentf
-savehist
-tabsession.el
+*
+!init.el

@@ -5,3 +5,5 @@ cd guessing_game/
 clear
 fastfetch
 clear
+cd .. 
+cd ..
